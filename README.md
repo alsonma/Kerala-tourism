@@ -1,2 +1,2 @@
 # Kerala-tourism
-kerala tourism website
+My first Kerala tourism website created during my intership days.
